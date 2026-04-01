@@ -19,7 +19,7 @@ Visualization: Chart.js
 Templating: Jinja2
 PDF Processing: Text extraction libraries
 ▶️ How to Run (Without Docker)
-git clone https://github.com/gantaNandini/resume-job-matcher.git
+git clone https://github.com/navyatejani/resume-job-matcher.git
 cd resume-job-matcher
 
 python -m venv venv
